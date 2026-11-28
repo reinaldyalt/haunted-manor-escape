@@ -1,5 +1,0 @@
-# Hexwood Manor .gitignore
-# NOTE: .kiro/ must NEVER be ignored — Kiroween requires it at the repo root.
-node_modules/
-.DS_Store
-*.log
