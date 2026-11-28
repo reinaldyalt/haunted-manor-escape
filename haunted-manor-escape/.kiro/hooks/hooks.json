@@ -1,0 +1,1 @@
+{"hooks":[{"command":"node test/test-game.js","description":"Re-run the game-logic suite whenever game rules or tests change.","event":"PostFileSave","match":"game\\.js$|test-game\\.js$","name":"test-on-save"},{"command":"node --check ${file}","description":"Syntax-check any JS file on save.","event":"PostFileSave","match":"\\.js$","name":"syntax-check-on-save"}],"version":1}
