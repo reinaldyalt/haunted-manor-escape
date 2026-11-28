@@ -1,0 +1,1 @@
+{"description":"Hexwood Manor — a Halloween escape-room game. Pure JS game logic, zero dependencies.","license":"MIT","name":"haunted-manor-escape","scripts":{"test":"node test/test-game.js"},"version":"1.0.0"}
